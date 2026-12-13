@@ -119,3 +119,4 @@ No; all writes go to the case database and output folders. Mount the image read-
 Autopsy is developed by Basis Technology and Sleuth Kit Labs; The Sleuth Kit is a separate open source library used by the platform. Windows, NTFS, and BitLocker are trademarks of Microsoft Corporation. Consult the official Autopsy documentation for current release details.
 
 <!-- m:091e51011c -->
+
